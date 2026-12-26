@@ -325,8 +325,8 @@
                         {
                             "type": "git",
                             "url": "https://git.aquamaniac.de/git/gwenhywfar",
-                            "commit": "97d21751783d0639749db3999243ad5933d09d98",
-                            "tag": "5.14.4",
+                            "commit": "9b9d9eb5a65d099e636bce14069a4f1b3fd2111b",
+                            "tag": "5.14.6",
                             "x-checker-data": {
                                 "is-important": true,
                                 "type": "git"
@@ -387,8 +387,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://pcsclite.apdu.fr/files/pcsc-lite-2.5.4.tar.xz",
-                            "sha256": "23b1c644ab4f13269d3a9ff26734f473f622deff6ed60492171a9a25f603f078",
+                            "url": "https://pcsclite.apdu.fr/files/pcsc-lite-2.5.5.tar.xz",
+                            "sha256": "388142b5908763afacbe8fff25f50f025c30a45697e1314e0a113f2e7e6eee4d",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 2611,
@@ -440,8 +440,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "http://prdownloads.sourceforge.net/tcl/tcl8.6.18-src.tar.gz",
-                            "sha256": "14f9af32b1767ff718477a8f974ad03c34341097e6b43f4ce54644ee974e268e",
+                            "url": "http://prdownloads.sourceforge.net/tcl/tcl8.6.19-src.tar.gz",
+                            "sha256": "667c2d3302c90d9d8c7285a3de744ee8ad97e725b959b4049a0f45a1d7a65238",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 4941,
